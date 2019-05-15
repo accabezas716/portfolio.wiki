@@ -5,7 +5,7 @@ Digital version of the Tower of Hanoi puzzle to be used in an academic research 
 * ### Windows
 DATE | FILE | SIZE
 -----|------|-----|
-01/20/2019 | [Tower of Hanoi.rar](Project/Versions/Windows/Tower%20of%20Hanoi.rar) | 31.8 MB
+01/20/2019 | [Tower of Hanoi.rar](https://github.com/accabezas716/portfolio/raw/master/Unity/Tower%20of%20Hanoi.rar) | 32 MB
 1. Download lastest windows runnable version
 2. Decompress .rar file
 3. Run **Tower of Hanoi.exe** file
