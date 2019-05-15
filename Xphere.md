@@ -3,4 +3,7 @@ there will be tools that will help you during the journey around the universe, t
 
 [![XPHERE gameplay](https://user-images.githubusercontent.com/20799456/57798594-b7e70c80-7712-11e9-94e9-cb79754705e3.png)](http://www.youtube.com/watch?v=henadnHBlY4)
 
-### WINDOWS version
+* ### Windows
+DATE | FILE | SIZE
+-----|------|-----|
+01/20/2019 | [Tower of Hanoi.rar](Project/Versions/Windows/Tower%20of%20Hanoi.rar) | 50. MB
