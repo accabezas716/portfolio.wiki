@@ -2,6 +2,8 @@
 
 Digital version of the Tower of Hanoi puzzle to be used in an academic research project that measures and observes user performance.
 
+[![XPHERE gameplay](https://user-images.githubusercontent.com/20799456/57798594-b7e70c80-7712-11e9-94e9-cb79754705e3.png)](http://www.youtube.com/watch?v=henadnHBlY4)
+
 * ### Windows
 DATE | FILE | SIZE
 -----|------|-----|
