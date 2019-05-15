@@ -2,7 +2,7 @@
 
 Digital version of the Tower of Hanoi puzzle to be used in an academic research project that measures and observes user performance.
 
-[![Tower of Hannoi]((https://user-images.githubusercontent.com/20799456/57801219-de0fab00-7718-11e9-8e82-df879363901a.png)](http://www.youtube.com/watch?v=66RnX9ztxS0)
+[![Tower of Hannoi](https://user-images.githubusercontent.com/20799456/57801219-de0fab00-7718-11e9-8e82-df879363901a.png)](http://www.youtube.com/watch?v=66RnX9ztxS0)
 
 * ### Windows
 DATE | FILE | SIZE
