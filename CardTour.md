@@ -6,7 +6,8 @@ Cardtour en un juego basado en cartas que brinda la posibilidad de experimentar 
 
 ![image](https://user-images.githubusercontent.com/20799456/57800444-0eeee080-7717-11e9-8772-56aeefde4822.png)
 
-https://user-images.githubusercontent.com/20799456/57802558-dc93b200-771b-11e9-83e6-dcbe1bd6aac7.png
+[![XPHERE gameplay](https://user-images.githubusercontent.com/20799456/57802558-dc93b200-771b-11e9-83e6-dcbe1bd6aac7.png)](http://www.youtube.com/watch?v=t0BvCVKshBQ)
+
 * ### Windows
 DATE | FILE | SIZE
 -----|------|-----|
