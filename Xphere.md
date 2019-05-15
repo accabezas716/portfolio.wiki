@@ -7,3 +7,7 @@ there will be tools that will help you during the journey around the universe, t
 DATE | FILE | SIZE
 -----|------|-----|
 2017 | [Xphere.rar](https://github.com/accabezas716/portfolio/raw/master/Unity/Xphere.rar) | 50. MB
+
+1. Download lastest windows runnable version
+2. Decompress .rar file
+3. Run **Xphere.exe** file
