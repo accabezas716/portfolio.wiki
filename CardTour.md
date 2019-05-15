@@ -10,7 +10,7 @@ Cardtour en un juego basado en cartas que brinda la posibilidad de experimentar 
 * ### Windows
 DATE | FILE | SIZE
 -----|------|-----|
-01/20/2019 | [Tower of Hanoi.rar](Project/Versions/Windows/Tower%20of%20Hanoi.rar) | 50.8 MB
+01/20/2019 | [Card Tour.rar](https://github.com/accabezas716/portfolio/raw/master/Unity/CardTour.rar) | 50.8 MB
 1. Download lastest windows runnable version
 2. Decompress .rar file
 3. Run **CardTour.exe** file
