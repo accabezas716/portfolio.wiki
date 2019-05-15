@@ -1,1 +1,7 @@
 # CardTour
+
+Cardtour en un juego basado en cartas que brinda la posibilidad de experimentar distintas formas de juego usando un mismo formato de cartas. Los jugadores en una partida se enfrentarán en una serie de minijuegos cortos que permitirán a la persona en turno retar a los demás jugadores.
+
+![image](https://user-images.githubusercontent.com/20799456/57800415-f979b680-7716-11e9-84f1-103e40c1d692.png)
+
+![image](https://user-images.githubusercontent.com/20799456/57800444-0eeee080-7717-11e9-8772-56aeefde4822.png)
